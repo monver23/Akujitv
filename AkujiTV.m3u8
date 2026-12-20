@@ -197,8 +197,6 @@ http://myultratv.com:8080/live/935917692tv/a4gqcz4/24006.ts
 #KODIPROP:inputstream.adaptive.license_key={'09ddfe3d63863cafaeb79d0546b098ab':'3de0f38dcf014827dfd5bec38743c6a2'}
 https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="hbo hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/HBO_HD_logo.png" group-title="",HBO MOVIES
-http://bgdc.live:25461/live/rodneyb5777/5777/13437.ts
 
 #EXTINF:-1 tvg-id="sony.us" tvg-name="SONY MOVIE CHANNEL" tvg-logo="http://primestreamstv.com/logos/Sony%20Movie%20Channel.png" group-title="",SONY MOVIE CHANNEL
 http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/38701.ts
