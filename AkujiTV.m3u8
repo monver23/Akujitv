@@ -200,8 +200,25 @@ http://136.239.158.10:6610/001/2/ch00000090990000001065/sec-f2-v1-a1.m3u8?JITPDR
 #KODIPROP:inputstream.adaptive.license_key={"07b138f30ad3441ca5a2f476e550af25":"826ee4deef4b45cfafd5f79a591b15c6"}
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
 
-#EXTINF:-1 tvg-id="24000" tvg-name="US: HBO Signature" tvg-logo="http://ltv-reloaded.xyz:2095/images/tvlogos/hbosignature.png" group-title="",HBO Signature
-http://myultratv.com:8080/live/935917692tv/a4gqcz4/24000.ts
+#EXTINF:-160 tvg-logo="https://www.dropbox.com/scl/fi/26kk7h1d1e8d8mwdu0h3v/file_000000004560821182b2d241ce24b4ac.png?rlkey=bm3itdmfrclbjv2fshnma2jr1&st=e8q6t72h&dl=1",HBO SIGNATURE 
+#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/104/104.mpd
+
+#EXTINF:-156 tvg-logo="https://www.dropbox.com/scl/fi/26kk7h1d1e8d8mwdu0h3v/file_000000004560821182b2d241ce24b4ac.png?rlkey=bm3itdmfrclbjv2fshnma2jr1&st=e8q6t72h&dl=1",HBO HITS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/105/105.mpd
 
 #EXTINF:-1 tvg-id="24006" tvg-name="US: HBO 2 FHD" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hbo2_lam.png" group-title="",HBO 2 FHD
 http://myultratv.com:8080/live/935917692tv/a4gqcz4/24006.ts
@@ -229,6 +246,27 @@ http://bgdc.live:25461/live/rodneyb5777/5777/14930.ts
 http://bgdc.live:25461/live/rodneyb5777/5777/14931.ts
 #EXTINF:-1 tvg-id="skyscifihorror.uk" tvg-name="SKY SCIFI/HORROR" tvg-logo="https://cantseeus.com/wp-content/uploads/2024/07/SCScifi.png" group-title="",SKY SCIFI/HORROR
 http://bgdc.live:25461/live/rodneyb5777/5777/14932.ts
+
+#EXTINF:-153 tvg-logo="https://www.dropbox.com/scl/fi/26kk7h1d1e8d8mwdu0h3v/file_000000004560821182b2d241ce24b4ac.png?rlkey=bm3itdmfrclbjv2fshnma2jr1&st=e8q6t72h&dl=1",ASTRO SHOWCASE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b8090c8361cc5cc5c1aac0ec2710de10:ca0d18538845bae2cb4f4a168036f174
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_primary.mpd
+
+#EXTINF:-154 tvg-logo="https://www.dropbox.com/scl/fi/26kk7h1d1e8d8mwdu0h3v/file_000000004560821182b2d241ce24b4ac.png?rlkey=bm3itdmfrclbjv2fshnma2jr1&st=e8q6t72h&dl=1",ASTRO FAMTIME
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=07fa6a9f7fe7806bba9b0e97d0ac5b10:c336fd7c8bb18d17bf63c9e46032a8ed
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5186/default_primary.mpd
+
+#EXTINF:-159 tvg-logo="https://www.dropbox.com/scl/fi/26kk7h1d1e8d8mwdu0h3v/file_000000004560821182b2d241ce24b4ac.png?rlkey=bm3itdmfrclbjv2fshnma2jr1&st=e8q6t72h&dl=1",ASTRO PRIMA
+http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNhsoIUgAe46XDz/video/index.m3u8
+
+#EXTINF:-155 tvg-logo="https://www.dropbox.com/scl/fi/26kk7h1d1e8d8mwdu0h3v/file_000000004560821182b2d241ce24b4ac.png?rlkey=bm3itdmfrclbjv2fshnma2jr1&st=e8q6t72h&dl=1",ASTRO SHOWTIME
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=699fb82c70a7ec297f33aa4423bab510:ed12557604838121d996f0d78379caa3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd
 
 #EXTINF:-1 tvg-id="RK436342" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/RK436342/7909906937139544-ACTION_SC_logo_color.jpg" group-title="",Action Movies - Rakuten TV
 https://action-rakuten-tv-us.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-7860/master.m3u8?
